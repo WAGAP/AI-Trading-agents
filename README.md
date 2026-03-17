@@ -1,8 +1,14 @@
-# AI-Trading-agents
-Polimarket-AI-bot
-# AI Trading Agents 🤖
+# AI Trading for Preduction Markets 🤖
+Building and testing AI agents for automated trading on prediction markets (Polymarket / TruthTensor).
 
-AI agents for trading prediction markets (Polymarket / TruthTensor)
+## WHY
+Exploring how  AI can improve decision-making in prediction markets using news,sentiment, and real-time data.
+
+
+## Next Steps
+-Improve strategy accurancy
+-Add more data sources
+-Optimize risck managment
 
 ## 🚀 Features
 - News-based decision making
